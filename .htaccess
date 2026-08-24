@@ -2,3 +2,8 @@ AuthType Basic
 AuthName "Attire — Temporarily Private"
 AuthUserFile .htpasswd
 Require valid-user
+
+ErrorDocument 401 /401.html
+<Files "401.html">
+  Require all granted
+</Files>
